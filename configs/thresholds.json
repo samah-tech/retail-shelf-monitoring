@@ -1,0 +1,6 @@
+{
+  "min_ratio_vs_baseline": 0.6,
+  "min_count_absolute": 1,
+  "gap_min_area_px": 20000,
+  "gap_empty_ratio_trigger": 0.35
+}
