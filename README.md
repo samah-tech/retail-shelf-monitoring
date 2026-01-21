@@ -20,11 +20,13 @@ It detects products on shelves, analyzes shelf conditions, and identifies stock 
 
 ## Project Structure
 
-app.py # Streamlit application
-src/ # Core logic
-configs/ # Zones & thresholds
-tools/ # Utilities & scripts
-data/ # Baseline database (local)
+
+- **app.py** – Streamlit application  
+- **src/** – Core logic  
+- **configs/** – Zones & thresholds  
+- **tools/** – Utilities & scripts  
+- **data/** – Baseline database (local)
+
 
 
 
